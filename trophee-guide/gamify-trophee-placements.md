@@ -9,8 +9,6 @@ In your **Trophee2DCampaignManager (or TropheeSpriteCampaignManager)**, you will
 
 <br>
 
-<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
-
 **Reward Configuration**
 
 The menu includes the following key fields:
