@@ -15,6 +15,8 @@ This section will guide you through setting up a project to start monetizing you
 
 <figure><img src="../.gitbook/assets/image (26).png" alt=""><figcaption></figcaption></figure>
 
-Once imported, you'll be ready to start integrating Trophee's monetization features into your Unity project.
+Once imported, you'll be ready to start integrating Trophee's monetization features into your Unity project. Open Window > Trophée Studio (the unified Editor window for credentials, placements, and sync) to configure your project.
 
-<figure><img src="../.gitbook/assets/image (27).png" alt=""><figcaption></figcaption></figure>
+
+
+<figure><img src="../.gitbook/assets/trophee_sdk_unity_quickstart.jpg" alt=""><figcaption></figcaption></figure>

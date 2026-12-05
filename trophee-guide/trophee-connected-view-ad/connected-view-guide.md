@@ -1,6 +1,6 @@
 # 🧩 Connected View Guide
 
-**Trophée Campaign Editor Integration**
+**Trophée Studio Integration**
 
 The **Connected View Placement** is a dynamic in-game video ad unit designed to display **non-intrusive, immersive brand videos** directly inside your gameplay environment. It can be positioned freely within your scene, blending naturally into the game world.
 
@@ -8,11 +8,11 @@ The **Connected View Placement** is a dynamic in-game video ad unit designed to 
 
 #### ⚙️ Step-by-Step Setup Guide
 
-**Step 1: Open Campaign Editor Window**
+**Step 1: Open Trophée Studio**
 
 1. In Unity, navigate to\
-   **Trophée → Campaign Editor Window**
-2. The Campaign Editor Window will open, displaying the campaign configuration interface.
+   **Trophée → Trophée Studio.**
+2. Trophée Studio will open; switch to the Placements tab to access the campaign configuration interface.
 
 ***
 

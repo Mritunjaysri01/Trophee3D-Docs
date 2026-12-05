@@ -38,6 +38,10 @@ For the usual setup, the only required choices are **Placement Mode** and, when 
 Use **Hybrid** when a placement should prefer a Trophee campaign but remain eligible for fallback banner demand (and VAST / Rewarded Video if fallbackAdType is configured).
 {% endhint %}
 
+
+
+<figure><img src="../.gitbook/assets/trophee_sdk_waterfall_flow.jpg" alt=""><figcaption></figcaption></figure>
+
 ## Choose a banner size
 
 The **Banner Size** dropdown is visible only when **Placement Mode** is set to **Hybrid** or **In Game Only**. Select the size that matches the placement reserved in your scene.

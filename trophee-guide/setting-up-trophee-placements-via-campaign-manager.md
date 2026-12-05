@@ -1,8 +1,6 @@
 # 👉 Setting Up Trophée Placements via Campaign Manager
 
-When you configure Trophée placements using the Campaign Manager, you will initially see a placeholder representing your selected placement type.
-
-
+When you configure Trophée placements using Trophée Studio (Placements tab), you will initially see a placeholder representing your selected placement type.
 
 <details>
 
@@ -37,11 +35,9 @@ When you configure Trophée placements using the Campaign Manager, you will init
 
 </details>
 
-
-
 ### Summary
 
-* **2D Placement**: Uses a **Canvas** and **Image** component for On-Menu screen placements and Sprite Renderer for embedded placements.&#x20;
+* **2D Placement**: Uses a **Canvas** and **Image** component for On-Menu screen placements and Sprite Renderer for embedded placements.
 * **3D Placement**: Uses a **Cube** to define positioning in the game world.
 * Both placements are customizable in **size and position** to match your game's layout and design needs.
 
@@ -49,4 +45,6 @@ By following these steps, you can seamlessly integrate Trophée placements into 
 
 Note: You need to implement logic to serve both placements. Refer to the Trophée Manager page for details.
 
-<figure><img src="../.gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
+
+
+<figure><img src="../.gitbook/assets/trophee_studio_placements_infographic.jpg" alt=""><figcaption></figcaption></figure>

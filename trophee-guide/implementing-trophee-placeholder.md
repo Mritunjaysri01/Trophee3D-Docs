@@ -16,4 +16,4 @@ void Start()
 }
 ```
 
-<figure><img src="../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/trophee_sdk_auto_vs_game_logic_mode.jpg" alt=""><figcaption></figcaption></figure>

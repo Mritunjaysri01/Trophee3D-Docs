@@ -4,13 +4,9 @@ Another way to integrate the Trophée solution is through game logic and scripti
 
 Follow these steps to load the Trophée solution:
 
-
-
 <details>
 
 <summary>Add Placement Objects</summary>
-
-
 
 * Add `Trophee2DPlacement` or `Trophee3DPlacement` inside your game and define its position.
 * You can also use the method calls available in `TropheeManager` to adjust the **size, scale, and position** of these placements dynamically.
@@ -161,11 +157,9 @@ void InitializeForPortrait()
 <summary>Troubleshooting</summary>
 
 * **GameObject Not Found**: Ensure the GameObject ID matches an existing object.
-* **Missing Campaign Component**: Attach `Trophee2DCampaignManager` or `tropheeSpriteRenderer` to the GameObject.
+* **Attach Trophee2DCampaignManager or TropheeSpriteCampaignManager to the GameObject.**
 * **Multiple Instances of TropheeManager**: Ensure there’s only one `TropheeManager` in the scene
 
 </details>
-
-
 
 By following these steps, you can seamlessly integrate and control Trophée placements through your game's logic, ensuring flexibility and dynamic positioning for in-game commerce experiences.

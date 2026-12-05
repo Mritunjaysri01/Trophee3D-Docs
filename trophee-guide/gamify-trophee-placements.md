@@ -1,15 +1,13 @@
-# 🎯 Gamify  Trophée Placements
+# 🎯 Gamify Trophée Placements
 
-In your **Trophée 2D Campaign Manager**, you will find a **Gamify Campaign** boolean option.
+In your **Trophee2DCampaignManager (or TropheeSpriteCampaignManager)**, you will find a **Gamify Campaign** boolean option.
 
 **Activating Gamify Campaign**
 
 * If you **enable** this option, a new menu will appear, allowing you to configure **user rewards** based on interactions with the Trophée Canvas.
 * To implement rewards, you need to call the associated functions from the **Trophée Manager** within your reward logic.
 
-&#x20;<br>
-
-<figure><img src="../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
+<br>
 
 <figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
 
