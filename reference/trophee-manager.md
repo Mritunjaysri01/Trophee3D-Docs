@@ -8,29 +8,35 @@ Below is a reference guide to all of TropheeManager’s public callbacks (events
 
 You can subscribe to these events to react to Trophee lifecycle and user-interaction events:
 
-| Event                            | Signature                     | Description                                                                                   |
-| -------------------------------- | ----------------------------- | --------------------------------------------------------------------------------------------- |
-| `OnNoInternet`                   | `event Action`                | Fired when the SDK detects no network connectivity.                                           |
-| `OnTropheeGCCanvasActivated`     | `event Action`                | Fired when the in-game “TropheeGC” canvas is opened.                                          |
-| `OnTropheeGCCanvasDeactivated`   | `event Action`                | Fired when the “TropheeGC” canvas is closed.                                                  |
-| `OnTropheePlacementActivated`    | `event Action<string>`        | Fired when a placement becomes active / visible; payload is the placement ID.                 |
-| `OnTropheePlacementDeactivated`  | `event Action<string>`        | Fired when a placement is hidden; payload is the placement ID.                                |
-| `OnTropheeAssetInteractionEvent` | `event Action<string>`        | Fired once per placement when the user interacts with the ad asset.                           |
-| `OnShareEvent`                   | `event Action<string>`        | Fired once per placement when the user taps “Share.”                                          |
-| `OnExploreEvent`                 | `event Action<string>`        | Fired once per placement when the user taps “Explore.”                                        |
-| `OnCopyEvent`                    | `event Action<string>`        | Fired once per placement when the user taps “Copy.”                                           |
-| OnPlacementReady                 | event Action\<string>         | Fired when a placement finishes loading and is ready to display; payload is the placement ID. |
-| OnPlacementFailed                | event Action\<string, string> | Fired when a placement fails to load; payload is the placement ID and error message.          |
+| Event                            | Signature                         | Description                                                                                   |
+| -------------------------------- | --------------------------------- | --------------------------------------------------------------------------------------------- |
+| `OnNoInternet`                   | `event Action`                    | Fired when the SDK detects no network connectivity.                                           |
+| `OnTropheeGCCanvasActivated`     | `event Action`                    | Fired when the in-game “TropheeGC” canvas is opened.                                          |
+| `OnTropheeGCCanvasDeactivated`   | `event Action`                    | Fired when the “TropheeGC” canvas is closed.                                                  |
+| `OnTropheePlacementActivated`    | `event Action<string>`            | Fired when a placement becomes active / visible; payload is the placement ID.                 |
+| `OnTropheePlacementDeactivated`  | `event Action<string>`            | Fired when a placement is hidden; payload is the placement ID.                                |
+| `OnTropheeAssetInteractionEvent` | `event Action<string>`            | Fired once per placement when the user interacts with the ad asset.                           |
+| `OnShareEvent`                   | `event Action<string>`            | Fired once per placement when the user taps “Share.”                                          |
+| `OnExploreEvent`                 | `event Action<string>`            | Fired once per placement when the user taps “Explore.”                                        |
+| `OnCopyEvent`                    | `event Action<string>`            | Fired once per placement when the user taps “Copy.”                                           |
+| OnPlacementReady                 | event Action\<string>             | Fired when a placement finishes loading and is ready to display; payload is the placement ID. |
+| OnPlacementFailed                | event Action\<string, string>     | Fired when a placement fails to load; payload is the placement ID and error message.          |
+| OnRewardEarned                   | event Action\<string, RewardData> | Fired when a Rewarded Video mediation ad grants a reward (placementId, RewardData).           |
+| OnVideoAdCompleted               | event Action\<string>             | Fired when a VAST video ad completes playback (placementId).                                  |
 
 #### Example: Subscribing to Events
 
-```csharp
-void Start()
-{
+<pre class="language-csharp"><code class="lang-csharp"><strong>void Start()
+</strong>{
     var mgr = TropheeManager.instance;
     mgr.OnNoInternet += HandleNoInternet;
     mgr.OnTropheePlacementActivated += id => Debug.Log($"Placement shown: {id}");
     mgr.OnTropheeAssetInteractionEvent += id => Debug.Log($"Asset interacted: {id}");
+   
+    mgr.OnRewardEarned += (id, reward) => Debug.Log($"Reward earned on {id}: {reward.Amount} {reward.Type}");
+   
+    mgr.OnVideoAdCompleted += id => Debug.Log($"Video ad completed: {id}");
+    
 }
 
 void HandleNoInternet()
@@ -38,7 +44,7 @@ void HandleNoInternet()
     // Show offline UI
     Debug.LogWarning("No internet connection – cannot load Trophee ads.");
 }
-```
+</code></pre>
 
 ***
 
@@ -148,6 +154,10 @@ public class AdController : MonoBehaviour
         mgr.OnTropheePlacementActivated += id => Debug.Log($"Shown: {id}");
         mgr.OnShareEvent += id => Debug.Log($"Shared: {id}");
         mgr.OnNoInternet += () => Debug.Log("Offline – retry later.");
+        
+        mgr.OnRewardEarned += (id, reward) => Debug.Log($"Reward earned on {id}: {reward.Amount} {reward.Type}");
+        
+        mgr.OnVideoAdCompleted += id => Debug.Log($"Video ad completed: {id}");
     }
 
     void Start()

@@ -226,3 +226,53 @@ TropheeManager.instance.OnPlacementFailed += (placementId, error) =>
 
 ```
 
+#### 12. OnRewardEarned
+
+
+
+Definition:
+
+
+
+An Action\<string, RewardData> invoked when a Rewarded Video mediation ad grants a reward. The first string is the placement ID and the second parameter is the RewardData payload.
+
+
+
+Use Case:
+
+
+
+Grant in-game currency, items, or bonuses to the player immediately upon earning a rewarded video reward.
+
+
+
+<pre><code>TropheeManager.instance.OnRewardEarned += (placementId, reward) =>
+{
+<strong>    Debug.Log($"Reward earned on {placementId}: {reward.Amount} {reward.Type}");
+</strong>};
+</code></pre>
+
+#### 13. OnVideoAdCompleted
+
+
+
+Definition:
+
+
+
+An Action\<string> invoked when a VAST video ad completes playback. The string is the placement ID.
+
+
+
+Use Case:
+
+
+
+Reward players for watching a full VAST video ad or resume game audio and UI after video playback finishes.
+
+```
+TropheeManager.instance.OnVideoAdCompleted += placementId =>
+{
+    Debug.Log($"VAST video completed on placement: {placementId}");
+};
+```

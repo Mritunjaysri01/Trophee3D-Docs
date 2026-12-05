@@ -14,8 +14,8 @@ The Trophee SDK provides two prefab variants for displaying campaign-related con
 Both prefabs contain similar UI elements—background, close button, and other containers. The primary difference is how they are laid out for different screen orientations.
 
 * **Prefab Locations**:
-  * `Assets/TropheeSDK/Runtime/Resources/Prefabs/tropheeCanvasHorizontal.prefab`
-  * `Assets/TropheeSDK/Runtime/Resources/Prefabs/tropheeCanvasVertical.prefab`
+  * `Assets/TropheeSDK/Runtime/Resources/Prefabs/TropheeCanvasHorizontal.prefab`
+  * `Assets/TropheeSDK/Runtime/Resources/Prefabs/TropheeCanvasVertical.prefab`
 
 #### When to Use Which Prefab
 

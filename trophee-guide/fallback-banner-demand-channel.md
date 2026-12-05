@@ -27,15 +27,15 @@ For the usual setup, the only required choices are **Placement Mode** and, when 
 
 ## Choose the Placement Mode
 
-| Mode | Behavior |
-| --- | --- |
-| **Game Commerce** | Requests only the configured Trophee Game Commerce campaign. |
-| **Hybrid** | Requests Game Commerce first, then the fallback banner channel when the first source has no available banner. |
-| **In Game Only** | Requests the fallback banner channel directly. |
-| **Rewarded Video Fallback** | Uses the rewarded mediation fallback flow instead of the banner demand channel. |
+| Mode                        | Behavior                                                                                                                                                                     |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Game Commerce**           | Requests only the configured Trophee Game Commerce campaign.                                                                                                                 |
+| **Hybrid**                  | Requests Game Commerce first; when Game Commerce is unfilled, requests an OpenRTB image banner and then falls back to VAST / Rewarded Video if fallbackAdType is configured. |
+| **In Game Only**            | Requests the fallback banner channel directly.                                                                                                                               |
+| **Rewarded Video Fallback** | Uses the rewarded mediation fallback flow instead of the banner demand channel.                                                                                              |
 
 {% hint style="info" %}
-Use **Hybrid** when a placement should prefer a Trophee campaign but remain eligible for fallback banner demand.
+Use **Hybrid** when a placement should prefer a Trophee campaign but remain eligible for fallback banner demand (and VAST / Rewarded Video if fallbackAdType is configured).
 {% endhint %}
 
 ## Choose a banner size
@@ -75,7 +75,6 @@ After the Inspector setup is saved, the SDK automatically:
 * Renders the returned image in the selected Canvas or Sprite placement.
 * Tracks viewable impressions and clicks.
 * Opens the creative destination URL when the player interacts with the banner.
-
 
 ## Troubleshooting
 

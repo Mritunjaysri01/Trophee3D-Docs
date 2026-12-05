@@ -13,12 +13,22 @@ Base campaign component shared across Trophée placements. Configures placement 
 
 
 * TRO\_PlacementID (string): Unique placement identifier configured in the Trophée dashboard and Campaign Editor.
-* fallbackAdType (FallbackAdType): Controls how fallback ads are selected when a primary campaign is unavailable:
+* fallbackAdType (FallbackAdType): Controls how fallback ads are selected when a primary campaign is unavailable. Available in both Hybrid and RewardedVideoFallback placement modes on Trophee2DCampaignManager and TropheeSpriteCampaignManager (in Hybrid mode: Game Commerce -> OpenRTB banner -> VAST/Rewarded Video fallback):
   * Automatic: Automatically selects the appropriate fallback ad channel.
   * VastVideoOnly: Uses only VAST video fallback ads.
   * RewardedVideoMediation: Uses rewarded video mediation (e.g., Google Mobile Ads) as fallback.
   * WaterfallBoth: Tries both VAST video and rewarded video mediation in waterfall order.
   * Disabled: Disables fallback ad playback.
+
+
+
+
+
+#### Testing Helpers
+
+
+
+SimulateUnfilledFallbackForTesting(string reason = "tester\_simulated\_unfilled"): Helper method on TropheeBaseCampaignManager that simulates an unfilled response during QA/testing so you can verify your fallbackAdType waterfall without waiting for a live unfilled ad.
 
 
 

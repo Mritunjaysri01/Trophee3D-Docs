@@ -21,10 +21,9 @@ The **Connected View Placement** is a dynamic in-game video ad unit designed to 
 1. Under **Placement Type**, open the dropdown menu.
 2. Select **Connected View Placement** from the list.
 
-🖼️ _Preview:_\
-When you select “Connected View Placement,” a **Connected View prefab (Prefabs/Connected View.prefab)** will automatically appear in your Scene view.
+🖼️ Preview:<br>
 
-***
+When you select “Connected View Placement,” a Connected View prefab (Prefabs/ConnectedView.prefab at Assets/TropheeSDK/Runtime/Resources/Prefabs/ConnectedView.prefab) will automatically appear in your Scene view.
 
 **Step 3: Position the Placement**
 
