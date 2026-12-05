@@ -24,7 +24,7 @@
 * [🎯 Gamify Trophée Placements](trophee-guide/gamify-trophee-placements.md)
 * [🎁 Trophée Player Gratification](trophee-guide/trophee-player-gratification.md)
 * [Trophee Connected View Ad](trophee-guide/trophee-connected-view-ad/README.md)
-  * [🧩 Retro TV Placement Guide](trophee-guide/trophee-connected-view-ad/retro-tv-placement-guide.md)
+  * [🧩 Connected View Guide](trophee-guide/trophee-connected-view-ad/connected-view-guide.md)
   * [TropheeConnectedPlayer – Field Reference](trophee-guide/trophee-connected-view-ad/tropheeconnectedplayer-field-reference.md)
 * [Trophee Connected :](trophee-guide/trophee-connected/README.md)
   * [🧩 Placement Behavior :](trophee-guide/trophee-connected/placement-behavior.md)

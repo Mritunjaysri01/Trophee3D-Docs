@@ -1,4 +1,4 @@
-# 🧩 Retro TV Placement Guide
+# 🧩 Connected View Guide
 
 **Trophée Campaign Editor Integration**
 
@@ -30,7 +30,7 @@ When you select “Connected View Placement,” a **Connected View prefab (Prefa
 
 1. Locate the newly spawned **ConnectedViewPlacement** object under the **Canvas** hierarchy in your **Scene**.
    * Path: `Canvas > ConnectedViewPlacement`
-2. Move, rotate, or scale the TV object to fit your environment — for example:
+2. Move, rotate, or scale the Connected View object to fit your environment — for example:
    * Beside pathways
    * Near checkpoints
    * Inside interactive zones
