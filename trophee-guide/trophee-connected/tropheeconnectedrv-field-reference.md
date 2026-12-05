@@ -84,8 +84,6 @@ Before release, verify the following:
 * Only one fallback ad can show at a time
 * Placement hides or deactivates cleanly if mediation has no fill
 
-####
-
 #### GAM Is Not Detected
 
 Confirm that Google Mobile Ads Unity SDK is installed and Unity has recompiled scripts.

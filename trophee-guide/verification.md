@@ -12,7 +12,7 @@ This guide outlines the steps for verifying your credentials using the TROPHÉE 
 
 * In Unity, navigate to the top menu bar.
 * Click on the `Trophée` tab.
-* From the dropdown menu, select `Verification`.
+* From the dropdown menu, select TropheeVerificationWindow (Trophee > TropheeVerificationWindow).
   * This will open the **Verification Window**.
 
 </details>
@@ -22,10 +22,10 @@ This guide outlines the steps for verifying your credentials using the TROPHÉE 
 <summary><strong>Step 2: Verify Yourself</strong></summary>
 
 * _"Please Verify Yourself"_
-* Enter your **Publisher ID** and **Game ID** in the respective fields on the right panel under the **Security Token Manager** script.
+* Enter your **Publisher ID** and **Game ID** in the respective fields on the right panel under the **Security Token Manager** script. Credentials are saved to Assets/TropheeSDK/Runtime/Resources/SecurityTokenHolder.asset.
   * **Publisher ID**: Your unique identifier provided by TROPHÉE.
   * **Game ID**: The unique ID of the game you are integrating with TROPHÉE.
-* After entering the IDs, click the `Verify Now` button in the Verification window.
+* After entering the IDs, click the `Verify Now` button in the Verification window. (Calls SecurityTokenManager.ValidateCredentials().)
 
 ![](<../.gitbook/assets/image (2).png>)
 

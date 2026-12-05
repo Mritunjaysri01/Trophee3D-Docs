@@ -14,8 +14,8 @@ The Trophee SDK provides two prefab variants for displaying campaign-related con
 Both prefabs contain similar UI elements—background, close button, and other containers. The primary difference is how they are laid out for different screen orientations.
 
 * **Prefab Locations**:
-  * `Assets/TropheeSDK/Runtime/Resources/TropheeCanvasHorizontal.prefab`
-  * `Assets/TropheeSDK/Runtime/Resources/TropheeCanvasVertical.prefab`
+  * `Assets/TropheeSDK/Runtime/Resources/Prefabs/tropheeCanvasHorizontal.prefab`
+  * `Assets/TropheeSDK/Runtime/Resources/Prefabs/tropheeCanvasVertical.prefab`
 
 #### When to Use Which Prefab
 
@@ -25,7 +25,7 @@ Both prefabs contain similar UI elements—background, close button, and other c
 ### 2. Getting Started: Opening and Editing the Prefab
 
 1. In Unity’s **Project** window, navigate to:\
-   `Assets/TropheeSDK/Runtime/Resources/`
+   `Assets/TropheeSDK/Runtime/Resources/Prefabs/`
 2. Locate the **TropheeCanvasHorizontal** or **TropheeCanvasVertical** prefab (depending on your game’s orientation).
 3. **Double-click** or **right-click → Open** to open the selected prefab in **Prefab Mode**. This will let you see and edit all the child objects in the prefab hierarchy.
 

@@ -38,6 +38,7 @@
 * [TropheeManager](reference/tropheemanager.md)
 * [TropheeSDK Shader Setup for 3D Model Placements](reference/tropheesdk-shader-setup-for-3d-model-placements.md)
 * [Trophee Manager](reference/trophee-manager.md)
+* [Placement Components Reference](reference/placement-components-reference.md)
 
 ***
 

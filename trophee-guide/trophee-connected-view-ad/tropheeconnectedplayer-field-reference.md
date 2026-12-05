@@ -142,6 +142,11 @@ Use this method to dynamically assign or change the display surface where the vi
 
 **Example:**
 
-```csharp
-videoPlayerController.SetTargetRawImageTropheeVideoPlayback(videoDisplayRawImage);
-```
+<pre class="language-csharp"><code class="lang-csharp"><strong>videoPlayerController.SetTargetRawImageTropheeVideoPlayback(videoDisplayRawImage);
+</strong></code></pre>
+
+### Events
+
+
+
+TropheeConnectedPlayer exposes the following C# events for tracking video ad lifecycle and user interaction:

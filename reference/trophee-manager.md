@@ -8,17 +8,19 @@ Below is a reference guide to all of TropheeManager’s public callbacks (events
 
 You can subscribe to these events to react to Trophee lifecycle and user-interaction events:
 
-| Event                            | Signature              | Description                                                                   |
-| -------------------------------- | ---------------------- | ----------------------------------------------------------------------------- |
-| `OnNoInternet`                   | `event Action`         | Fired when the SDK detects no network connectivity.                           |
-| `OnTropheeGCCanvasActivated`     | `event Action`         | Fired when the in-game “TropheeGC” canvas is opened.                          |
-| `OnTropheeGCCanvasDeactivated`   | `event Action`         | Fired when the “TropheeGC” canvas is closed.                                  |
-| `OnTropheePlacementActivated`    | `event Action<string>` | Fired when a placement becomes active / visible; payload is the placement ID. |
-| `OnTropheePlacementDeactivated`  | `event Action<string>` | Fired when a placement is hidden; payload is the placement ID.                |
-| `OnTropheeAssetInteractionEvent` | `event Action<string>` | Fired once per placement when the user interacts with the ad asset.           |
-| `OnShareEvent`                   | `event Action<string>` | Fired once per placement when the user taps “Share.”                          |
-| `OnExploreEvent`                 | `event Action<string>` | Fired once per placement when the user taps “Explore.”                        |
-| `OnCopyEvent`                    | `event Action<string>` | Fired once per placement when the user taps “Copy.”                           |
+| Event                            | Signature                     | Description                                                                                   |
+| -------------------------------- | ----------------------------- | --------------------------------------------------------------------------------------------- |
+| `OnNoInternet`                   | `event Action`                | Fired when the SDK detects no network connectivity.                                           |
+| `OnTropheeGCCanvasActivated`     | `event Action`                | Fired when the in-game “TropheeGC” canvas is opened.                                          |
+| `OnTropheeGCCanvasDeactivated`   | `event Action`                | Fired when the “TropheeGC” canvas is closed.                                                  |
+| `OnTropheePlacementActivated`    | `event Action<string>`        | Fired when a placement becomes active / visible; payload is the placement ID.                 |
+| `OnTropheePlacementDeactivated`  | `event Action<string>`        | Fired when a placement is hidden; payload is the placement ID.                                |
+| `OnTropheeAssetInteractionEvent` | `event Action<string>`        | Fired once per placement when the user interacts with the ad asset.                           |
+| `OnShareEvent`                   | `event Action<string>`        | Fired once per placement when the user taps “Share.”                                          |
+| `OnExploreEvent`                 | `event Action<string>`        | Fired once per placement when the user taps “Explore.”                                        |
+| `OnCopyEvent`                    | `event Action<string>`        | Fired once per placement when the user taps “Copy.”                                           |
+| OnPlacementReady                 | event Action\<string>         | Fired when a placement finishes loading and is ready to display; payload is the placement ID. |
+| OnPlacementFailed                | event Action\<string, string> | Fired when a placement fails to load; payload is the placement ID and error message.          |
 
 #### Example: Subscribing to Events
 
@@ -44,10 +46,11 @@ void HandleNoInternet()
 
 Use these to test SDK state before taking action:
 
-| Method                                 | Signature                       | Description                                                                |
-| -------------------------------------- | ------------------------------- | -------------------------------------------------------------------------- |
-| `IsAdCached(string placementId)`       | `bool IsAdCached(string)`       | Returns `true` if an ad has already been fetched & cached for that ID.     |
-| `IsPlacementReady(string placementId)` | `bool IsPlacementReady(string)` | Returns `true` if the cached ad data, icon sprite, etc., are fully loaded. |
+| Method                                    | Signature                                 | Description                                                                                      |
+| ----------------------------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| `IsAdCached(string placementId)`          | `bool IsAdCached(string)`                 | Returns `true` if an ad has already been fetched & cached for that ID.                           |
+| `IsPlacementReady(string placementId)`    | `bool IsPlacementReady(string)`           | Returns `true` if the cached ad data, icon sprite, etc., are fully loaded.                       |
+| IsPlacementReadyAsync(string placementId) | Task\<bool> IsPlacementReadyAsync(string) | Asynchronously waits until the placement data and assets are loaded and returns true when ready. |
 
 #### Example: Checking Readiness
 
@@ -85,7 +88,7 @@ TropheeManager.instance.InitializeTropheePlacement(
     sound: true,
     animate: false,
     CanvasWindowOrientation: 0,
-    onTropheeAssetInteraction: id => Debug.Log($"User tapped {id}")
+    onTropheeAssetInteraction: () => Debug.Log("User tapped placement")
 );
 
 // Hide again when you want to remove it:
@@ -125,15 +128,9 @@ TropheeManager.instance.ClearCachedAd("Banner_01");
 var data = TropheeManager.instance.GetCachedAdData("Banner_01");
 ```
 
-#### Placement Lookup
 
-```csharp
-// Get a reference to the placement component itself:
-var bannerMgr = TropheeManager.instance.GetPlacement<Trophee2DPlacementManager>("Banner_01");
-bannerMgr.SomePublicProperty = ...;
-```
 
-###
+
 
 ***
 
@@ -171,7 +168,7 @@ public class AdController : MonoBehaviour
             sound: true,
             animate: true,
             CanvasWindowOrientation: 1,
-            onTropheeAssetInteraction: id => Debug.Log($"User interacted with {id}")
+            onTropheeAssetInteraction: () => Debug.Log($"User interacted with {placementId}")
         );
     }
 

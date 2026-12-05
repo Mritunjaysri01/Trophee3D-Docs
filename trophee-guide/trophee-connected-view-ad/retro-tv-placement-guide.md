@@ -2,7 +2,7 @@
 
 **Trophée Campaign Editor Integration**
 
-The **Retro TV Placement** is a dynamic in-game video ad unit designed to display **non-intrusive, immersive brand videos** directly inside your gameplay environment. It can be positioned freely within your scene, blending naturally into the game world.
+The **Connected View Placement** is a dynamic in-game video ad unit designed to display **non-intrusive, immersive brand videos** directly inside your gameplay environment. It can be positioned freely within your scene, blending naturally into the game world.
 
 ***
 
@@ -19,17 +19,17 @@ The **Retro TV Placement** is a dynamic in-game video ad unit designed to displa
 **Step 2: Select Placement Type**
 
 1. Under **Placement Type**, open the dropdown menu.
-2. Select **Retro TV Placement** from the list.
+2. Select **Connected View Placement** from the list.
 
 🖼️ _Preview:_\
-When you select “Retro TV Placement,” a **Retro TV prefab** will automatically appear in your Scene view.
+When you select “Connected View Placement,” a **Connected View prefab (Prefabs/Connected View.prefab)** will automatically appear in your Scene view.
 
 ***
 
 **Step 3: Position the Placement**
 
-1. Locate the newly spawned **RetroTVScreen** object under the **Canvas** hierarchy in your **Scene**.
-   * Path: `Canvas > RetroTVScreen`
+1. Locate the newly spawned **ConnectedViewPlacement** object under the **Canvas** hierarchy in your **Scene**.
+   * Path: `Canvas > ConnectedViewPlacement`
 2. Move, rotate, or scale the TV object to fit your environment — for example:
    * Beside pathways
    * Near checkpoints
@@ -42,7 +42,7 @@ When you select “Retro TV Placement,” a **Retro TV prefab** will automatical
 **Step 4: Instantiate in Scene**
 
 Once configured, click **Instantiate** to finalize the placement.\
-Your Retro TV will now dynamically fetch and display **high-quality brand video ads** during gameplay.
+Your Connected View Placement will now dynamically fetch and display **high-quality brand video ads** during gameplay.
 
 ***
 

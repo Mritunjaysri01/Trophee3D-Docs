@@ -4,6 +4,26 @@ TROPHÉE Unity SDK: Campaign Management
 
 Once you've completed the verification process, you can manage and set up campaigns in your game using the **Campaign Editor Window**.
 
+
+
+1\. Open Trophee > CampaignEditorWindow
+
+
+
+Select Placement Type (2D Placement, 3D Placement, or Connected View Placement)
+
+
+
+Configure TRO\_PlacementID, orientation, and optional gamification/fallback settings in the Inspector
+
+
+
+Click Instantiate to add to the active scene
+
+
+
+Use Refresh Placements and Sync Placements
+
 <details>
 
 <summary><strong>Step 1: Access the Campaign Editor Window</strong></summary>
@@ -19,7 +39,7 @@ Once you've completed the verification process, you can manage and set up campai
 <summary><strong>Step 2: Configure Campaign Settings</strong></summary>
 
 * **Placement Type**:
-  * Select how you want to display the campaign (e.g., **2D Placement**, **3D Placement**).
+  * Select how you want to display the campaign (e.g., **2D Placement**, **3D Placement, or Connected View Placement).**
 * **Orientation Mode**:
   * Choose between **Landscape Mode** or **Portrait Mode** depending on your game's layout.
 * **Player Tag**:
@@ -33,7 +53,7 @@ Once you've completed the verification process, you can manage and set up campai
 
 <details>
 
-<summary><strong>Step 4: Instantiate the Campaign</strong></summary>
+<summary><strong>Step 3: Instantiate the Campaign</strong></summary>
 
 After configuring all the settings, click the `Instantiate` button to activate the campaign within your game.
 
@@ -43,9 +63,9 @@ After configuring all the settings, click the `Instantiate` button to activate t
 
 <details>
 
-<summary><strong>Step 5: Refresh Campaign List</strong></summary>
+<summary><strong>Step 4: Refresh &#x26; Sync Placements</strong></summary>
 
-To check for new or updated campaigns, click the `Refresh` button at the bottom left of the window.
+To check for new or updated campaigns, click the `Refresh` button at the bottom left of the window. Use Refresh Placements and Sync Placements to keep scene placements up to date.
 
 </details>
 

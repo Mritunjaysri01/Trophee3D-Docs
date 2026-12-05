@@ -173,28 +173,56 @@ TropheeManager.instance.OnCopyEvent += placementId =>
 
 ***
 
-## Trophee trigger policy
 
-* Default: each trigger fires once per placement per session (guarded by internal flags).&#x20;
-* Allow repeats globally: call `TropheeManager.instance.SetAllowRepeatedTriggers(true);` and triggers will fire every time.
-* &#x20;Allow repeat for a specific placement: call `TropheeManager.instance.ResetPlacementEventFlags(placementId);` before triggering again.&#x20;
-* Affected events: OnTropheeAssetInteractionEvent, OnShareEvent, OnExploreEvent, OnCopyEvent. Usage
 
-```csharp
-// enable repeats for all placements
-TropheeManager.instance.SetAllowRepeatedTriggers(true);
-// OR just reset one placement’s flags before re-triggering
-TropheeManager.instance.ResetPlacementEventFlags("TRO_MainMenu_Banner"); 
+#### 10. OnPlacementReady
+
+
+
+**Definition:**<br>
+
+An Action\<string> invoked when a placement finishes loading and is ready to display. The string is the placement ID.
+
+
+
+**Use Case:**<br>
+
+Track readiness or trigger placement-dependent UI once assets have loaded.
+
+
+
+```
+TropheeManager.instance.OnPlacementReady += placementId =>
+{
+    Debug.Log($"Placement ready: {placementId}");
+};
+```
+
+
+
+#### 11. OnPlacementFailed
+
+
+
+**Definition:**<br>
+
+An Action\<string, string> invoked when a placement fails to load or initialize. The first string is the placement ID and the second string is the error reason.
+
+
+
+**Use Case:**<br>
+
+Log errors, fall back to alternative ad networks or in-game UI, and ensure smooth gameplay continuity.
+
+```
+TropheeManager.instance.OnPlacementFailed += (placementId, error) =>
+{
+    Debug.LogWarning($"Placement {placementId} failed: {error}");
+};
+
+
+
+
 
 ```
 
-### Notes :
-
-* When repeats are disabled (default), flags clear when the GC canvas deactivates (TriggerOnTropheeGCCanvasDeactivated) or on scene load via ResetAllEvents.&#x20;
-* Keep placement IDs consistent; resets are per placement.&#x20;
-
-
-
-
-
-**By wiring into these callbacks, you gain full control over how your game responds at every step of the Game-Commerce flow—from network errors through ad impressions to user engagement and rewards.**

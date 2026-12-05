@@ -1,6 +1,6 @@
 # Prerequisites:
 
-Before using Connectec RV Fallback with GAM rewarded ads, developers should configure app-ads.txt for their app.
+Before using Connected RV Fallback with GAM rewarded ads, developers should configure app-ads.txt for their app.
 
 app-ads.txt is an industry standard that lets app developers publicly declare which ad systems are authorized to sell their app inventory. For mobile apps, this is required by many demand partners and strongly recommended by Google.
 
